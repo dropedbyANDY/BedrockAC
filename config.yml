@@ -1,0 +1,57 @@
+# BedrockAC v1.2 - Solo Bedrock, Java ignorado. Paper 1.21.11 - DADOBOX
+# TODO es custom: cada check se puede prender / apagar y elegir que pasa.
+# Acciones validas: TELEPORT, CANCELAR_GOLPE, WARN, KICK, BAN, NADA
+# Si modo-prueba es true, SOLO avisa en consola, no castiga a nadie. Ideal para probar sin banear legit.
+
+general:
+  debug: false
+  modo-prueba: false
+
+gui:
+  enabled: true
+  # Titulo del menu principal. Se ve en el GUI como DADOBOX | Alertas
+  titulo-principal: "&6DADOBOX &8| &fAlertas"
+
+movimiento:
+  enabled: true
+  fuerza-retroceso: 1.2
+  accion: TELEPORT
+  flags-para-kick: 10
+  flags-para-ban: 20
+
+combate:
+  reach:
+    enabled: true
+    max-reach: 4.5
+    accion: CANCELAR_GOLPE
+    flags-para-kick: 8
+    flags-para-ban: 15
+  killaura:
+    enabled: true
+    max-cps: 16
+    max-giro: 120.0
+    multi-target: true
+    accion: WARN
+    flags-para-kick: 8
+    flags-para-ban: 15
+  hitbox:
+    enabled: true
+    expansion-maxima: 0.35
+    accion: WARN
+    flags-para-kick: 8
+    flags-para-ban: 15
+  wallhit:
+    enabled: true
+    permitir-telarana: true
+    max-telaranas-si-adentro: 1
+    max-telaranas-si-afuera: 0
+    accion: CANCELAR_GOLPE
+    flags-para-kick: 8
+    flags-para-ban: 15
+
+castigos:
+  mensaje-retroceso: "&c[BedrockAC] Retroceso! Movimiento no permitido."
+  mensaje-golpe-cancelado: "&c[BedrockAC] Golpe cancelado: a traves de pared / reach."
+  mensaje-warn: "&c[BedrockAC] Detectado {check}. No uses hacks."
+  comando-ban: "ban {jugador} BedrockAC: hacks detectados"
+  comando-kick: "kick {jugador} BedrockAC: movimiento/golpe sospechoso"

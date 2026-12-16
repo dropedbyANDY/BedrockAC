@@ -1,0 +1,21 @@
+name: BedrockAC
+version: 1.2.0
+main: com.dadobox.bedrockac.BedrockAC
+api-version: '1.21'
+description: AntiCheat solo Bedrock Paper 1.21.11 - DADOBOX con GUI de alertas
+author: DADOBOX
+commands:
+  bedrockac:
+    description: BedrockAC - reload, alertas, limpiar
+    usage: /bedrockac <reload|alertas|limpiar>
+    permission: bedrockac.reload
+permissions:
+  bedrockac.reload:
+    description: Permite recargar BedrockAC
+    default: op
+  bedrockac.bypass:
+    description: Ignora los checks de BedrockAC
+    default: op
+  bedrockac.gui:
+    description: Permite abrir el GUI de alertas
+    default: op
